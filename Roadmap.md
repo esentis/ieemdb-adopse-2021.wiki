@@ -1,6 +1,6 @@
 ### Project Milestones
 
-* ***08/03/2021*** <br>Discord server created for our main communication middleware.
+* ***08/03/2021*** <br>Discord server created for our main communication medium.
 * ***13/03/2021*** <br>Frontend design decided.<br>
 ![Original concept](https://i.imgur.com/v0iSC9o.png)
 
