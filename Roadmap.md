@@ -10,3 +10,6 @@
 Initial repo created, all members got invited so as our instructor.
 * ***13/03/2021*** <br>**Second meeting occured**. <br>Brief discuss about our basic DB Schema. <br>
 Weekly tasks distributed on kanban board.
+* ***21/03/2021***<br>**Third meeting occured**
+* ***26/03/2021***<br>**Fourth meeting occured**
+* ***28/03/2021***<br>**Fifth meeting occured**
