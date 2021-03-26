@@ -1,14 +1,3 @@
 ### Functional Requirements
 
-1. Εγγραφή / Είσοδος χρήστη στο σύστημα
-2. Αναζήτηση / Φιλτράρισμα ταινιών με πολλαπλά κριτήρια:
-- Όνομα
-- Χρονολογία
-- Είδος
-- Σκηνοθέτη
-- Συγγραφέα
-- Διάρκεια
-- Βαθμολογία
-3. Σήμανση ταινιών ως αγαπημένα
-4. Βαθμολογία ταινιών (1-10)
-5. Προβολή κατηγορίας featured movies που αλλάζει δυναμικά απο τον admin του συστήματος (π.χ last 10 horror movies + last 10 action movies where Duration > 120’)
+[Google Doc](https://docs.google.com/spreadsheets/d/1P1GjrX_-LRxUWh2IsF2gBy94z3yf7DLOYmVLqgnW52o/edit#gid=0)
