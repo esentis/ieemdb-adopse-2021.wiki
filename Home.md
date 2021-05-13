@@ -6,3 +6,4 @@ Here you will find all the insights about the project documented in a well manne
 * [Functional Requirements](Functional-Requirements)
 * [Roadmap](Roadmap)
 * [Roles](Roles)
+* [Feedback](Feedback)
