@@ -3,7 +3,7 @@
 Here you will find all the insights about the project documented in a well manner.
 
 * [API](API)
-* [Functional Requirements](Functional-Requirements)
+* [Functional Requirements](https://docs.google.com/spreadsheets/d/1P1GjrX_-LRxUWh2IsF2gBy94z3yf7DLOYmVLqgnW52o/edit?usp=sharing)
 * [Roadmap](Roadmap)
 * [Roles](Roles)
 * [Feedback](Feedback)
