@@ -13,4 +13,4 @@
 
 [Γαβριηλίδης Δημήτριος / GavriilJim](https://github.com/GavriilJim)
 
-[Μαστρομανώλης Θεόδωρος  / GavriilJim](https://github.com/TeoMastro)
+[Μαστρομανώλης Θεόδωρος  / TeoMastro](https://github.com/TeoMastro)
