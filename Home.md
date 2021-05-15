@@ -6,4 +6,4 @@ Here you will find all the insights about the project documented in a well manne
 * [Functional Requirements](https://docs.google.com/spreadsheets/d/1P1GjrX_-LRxUWh2IsF2gBy94z3yf7DLOYmVLqgnW52o/edit?usp=sharing)
 * [Roadmap](Roadmap)
 * [Roles](Roles)
-* [Feedback](Feedback)
+* [Feedback](https://docs.google.com/forms/d/e/1FAIpQLScRPErfiUuiNa2wp8Gp8TOtOH-1x0ZUAamHFNyNSfbvubB5nA/viewform)
