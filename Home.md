@@ -4,7 +4,7 @@
 </p>
 
 * [API Documentation](https://ieemdb.azurewebsites.net/docs/index.html)
-* [Dabase ER](https://heuristic-raman-64f8f2.netlify.app/)
+* [Database ER](https://heuristic-raman-64f8f2.netlify.app/)
 * [Functional Requirements](https://docs.google.com/spreadsheets/d/1P1GjrX_-LRxUWh2IsF2gBy94z3yf7DLOYmVLqgnW52o/edit?usp=sharing)
 * [Meetings](Meetings)
 * [Roles](Roles)
