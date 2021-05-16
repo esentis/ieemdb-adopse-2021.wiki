@@ -1,6 +1,7 @@
-
-# Welcome to IEEMDB Wiki
-Here you will find all the insights about the project documented in a well manner.
+<p align="center">
+  <img src="https://i.imgur.com/W5Fsxai.png" alt="IEEMDB" height=350/> <br /><br />
+  <span>Here you will find all the insights about the project documented in a well manner.</span>
+</p>
 
 * [API Documentation](https://ieemdb.azurewebsites.net/docs/index.html)
 * [Dabase ER](https://heuristic-raman-64f8f2.netlify.app/)
